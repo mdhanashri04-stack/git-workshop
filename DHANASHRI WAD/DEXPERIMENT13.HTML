@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Demonstration</title>
+
+    <!-- External CSS Link -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        .internal {
+            color: navy;
+            font-size: 18px;
+            font-family: "Trebuchet MS", sans-serif;
+            line-height: 1.6;
+            border: 2px dashed navy;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2 style="font-family: cursive; font-style: italic;color: crimson;">BEACHES</h2>
+
+    <!-- Inline CSS -->
+    <p style="color: maroon; font-size: 18px; line-height: 1.6; 
+              border: 2px dotted maroon; padding: 15px; margin-bottom: 15px;">
+        <b>Beaches of India:</b><br>
+        India is home to some of the most beautiful beaches in the world. 
+        Beaches like Goa, Varkala, Kovalam, and Radhanagar attract tourists 
+        due to their golden sands, clear waters, and relaxing atmosphere. 
+        Inline CSS is applied directly inside the HTML element using the 
+        style attribute, which affects only that particular element.
+    </p>
+
+    <!-- Internal CSS -->
+    <p class="internal">
+        <b>Beaches of Australia:</b><br>
+        Australia has a long coastline filled with stunning beaches such as 
+        Bondi Beach, Whitehaven Beach, and Surfers Paradise. These beaches are 
+        famous for surfing, scenic beauty, and marine life. Internal CSS is 
+        written inside the style tag in the head section and is used to style 
+        multiple elements within the same web page.
+    </p>
+
+    <!-- External CSS -->
+    <p class="external">
+        <b>Beaches of Maldives:</b><br>
+        The Maldives is known for its crystal-clear waters, coral reefs, and 
+        luxurious beach resorts. The beaches here are ideal for snorkeling, 
+        diving, and relaxation. External CSS is written in a separate file and 
+        linked to the HTML document, making it easier to maintain and reuse 
+        styles across multiple web pages.
+    </p>
+
+</body>
+</html>

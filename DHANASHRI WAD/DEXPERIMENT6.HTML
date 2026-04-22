@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Alignment Example</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fb;
+            padding: 20px;
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-top: 40px;
+        }
+        img {
+            border: 3px solid #444;
+            border-radius: 12px;
+            padding: 5px;
+            background-color: #fff;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .left {
+            float: left;
+            margin: 20px;
+        }
+
+        .center {
+            display: block;
+            margin: 20px auto;
+        }
+
+        .right {
+            float: right;
+            margin: 20px;
+        }
+        /* Clear float after images */
+        .clear {
+            clear: both;
+        }
+    </style>
+</head>
+<body>
+    <h2>Image aligned to the Left</h2>
+    <img src="Nature.jpg" alt="Beautiful nature scenery" class="left" width="200">
+    <div class="clear"></div>
+    <h2>Image aligned to the Center</h2>
+    <img src="Mountain.jpg" alt="Mountain landscape" class="center" width="200">
+    <h2>Image aligned to the Right</h2>
+    <img src="Sunset1.jpg" alt="Sunset view" class="right" width="200">
+    <div class="clear"></div>
+</body>
+</html>

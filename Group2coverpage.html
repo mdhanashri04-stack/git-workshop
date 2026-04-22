@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MindHive - Group Activity Cover Page (Blue Theme)</title>
+
+    <style>
+        /* ---------- RESET ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* ---------- PAGE & PRINT SETTINGS ---------- */
+        @page {
+            size: A4;
+            margin: 10mm;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #e0f2f1;
+            min-height: 100vh;
+        }
+
+        .page {
+            width: 210mm;
+            height: 297mm;
+            margin: 5mm auto;
+            position: relative;
+            padding: 14mm 16mm 16mm 16mm;
+            overflow: hidden;
+            border-radius: 10px;
+            border: 1px solid #b0bec5;
+            background:
+                radial-gradient(circle at top left, rgba(129,212,250,0.6) 0, transparent 52%),
+                radial-gradient(circle at bottom right, rgba(178,235,242,0.8) 0, transparent 55%),
+                #ffffff;
+            box-shadow: 0 10px 26px rgba(0,0,0,0.25);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        @media print {
+            body {
+                background: #ffffff;
+            }
+            .page {
+                margin: 0;
+                border-radius: 0;
+                box-shadow: none;
+            }
+        }
+
+        /* ---------- DECORATIVE BANDS ---------- */
+        .left-band {
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 12mm;
+            background: linear-gradient(180deg, #0288d1, #00bfa5);
+        }
+
+        .top-ribbon {
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 12mm;
+            height: 32mm;
+            background: linear-gradient(90deg, #b3e5fc, #e0f7fa, #c8e6c9);
+            opacity: 0.9;
+            z-index: 1;
+        }
+
+        .dot-grid {
+            position: absolute;
+            inset: 24mm 20mm 24mm 24mm;
+            background-image:
+                radial-gradient(circle, rgba(3,155,229,0.35) 1px, transparent 1px);
+            background-size: 18px 18px;
+            opacity: 0.32;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .corner-badge {
+            position: absolute;
+            right: 18mm;
+            top: 16mm;
+            padding: 8px 14px;
+            border-radius: 12px;
+            border: 1px solid rgba(2,119,189,0.7);
+            background: #e1f5fe;
+            color: #01579b;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.8px;
+            z-index: 3;
+        }
+
+        .corner-badge span {
+            display: block;
+        }
+
+        .code-fade {
+            position: absolute;
+            inset: 70mm 22mm auto 26mm;
+            font-family: "Consolas","Courier New",monospace;
+            font-size: 11px;
+            line-height: 1.5;
+            color: rgba(38,70,83,0.6);
+            white-space: pre;
+            opacity: 0.28;
+            z-index: 1;
+        }
+
+        /* ---------- MAIN CONTENT ---------- */
+        .content {
+            position: relative;
+            z-index: 4;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            color: #004d40;
+        }
+
+        /* HEADER */
+        .header {
+            text-align: center;
+            margin-bottom: 10mm;
+            padding-top: 6mm;
+        }
+
+        .college-name {
+            font-size: 22px;
+            font-weight: 800;
+            letter-spacing: 0.8px;
+            color: #01579b;
+        }
+
+        .department {
+            font-size: 13px;
+            margin-top: 4px;
+            color: #006064;
+        }
+
+        .header-line {
+            width: 80%;
+            height: 2px;
+            margin: 9px auto 0;
+            border-radius: 999px;
+            background: linear-gradient(to right, #00796b, #0288d1, #ffb300);
+            box-shadow: 0 0 5px rgba(3,155,229,0.6);
+        }
+
+        .header-chips {
+            margin-top: 6px;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .chip {
+            padding: 4px 12px;
+            border-radius: 999px;
+            border: 1px solid rgba(2,119,189,0.55);
+            font-size: 11px;
+            color: #004d40;
+            background: rgba(225,245,254,0.96);
+        }
+
+        /* MIDDLE: LOGO + TITLES */
+        .mid-row {
+            display: grid;
+            grid-template-columns: auto 1fr auto;
+            align-items: center;
+            gap: 12mm;
+            margin-top: 10mm;
+        }
+
+        .logo-block {
+            text-align: center;
+        }
+
+        .logo-tile {
+            width: 95px;
+            height: 95px;
+            border-radius: 28px;
+            background: linear-gradient(135deg, #0288d1, #00bfa5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 6px;
+            box-shadow:
+                0 0 10px rgba(3,155,229,0.7),
+                0 0 18px rgba(0,191,165,0.5);
+        }
+
+        .logo-tile span {
+            font-size: 30px;
+            font-weight: 900;
+            color: #ffffff;
+        }
+
+        .logo-text {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 2.5px;
+            color: #006064;
+        }
+
+        .center-titles {
+            text-align: center;
+        }
+
+        .activity-label {
+            font-size: 13px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: #00796b;
+        }
+
+        .main-title {
+            font-size: 26px;
+            margin-top: 5px;
+            font-weight: 800;
+            color: #01579b;
+            text-transform: uppercase;
+        }
+
+        .sub-title {
+            font-size: 14px;
+            margin-top: 5px;
+            color: #004d40;
+        }
+
+        .topic-pill {
+            display: inline-block;
+            margin-top: 8px;
+            padding: 7px 18px;
+            border-radius: 999px;
+            border: 1px solid rgba(255,160,0,0.9);
+            background: radial-gradient(circle at top left, #ffe082, #ffffff);
+            font-weight: 600;
+            font-size: 14px;
+            color: #e65100;
+            box-shadow: 0 0 6px rgba(255,160,0,0.6);
+        }
+
+        .tag-small {
+            margin-top: 6px;
+            font-family: "Consolas","Courier New",monospace;
+            font-size: 11px;
+            color: #0277bd;
+        }
+
+        .class-tag {
+            border-radius: 10px;
+            padding: 6px 10px;
+            border: 1px solid rgba(2,119,189,0.5);
+            background: rgba(225,245,254,0.96);
+            font-size: 11px;
+            text-align: right;
+            color: #004d40;
+        }
+
+        .class-tag span {
+            display: block;
+        }
+
+        /* CONCEPT STRIP */
+        .concept-strip {
+            margin-top: 12mm;
+            border-radius: 9px;
+            border: 1px solid rgba(128,222,234,0.8);
+            background: linear-gradient(90deg, #b3e5fc, #e0f7fa, #c8e6c9);
+            padding: 8px 12px;
+        }
+
+        .concept-title {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: #01579b;
+            margin-bottom: 4px;
+        }
+
+        .concept-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 6px;
+            font-size: 11px;
+        }
+
+        .concept-item {
+            display: grid;
+            grid-template-columns: auto 1fr;
+            column-gap: 5px;
+            row-gap: 1px;
+            align-items: center;
+        }
+
+        .concept-icon {
+            width: 20px;
+            height: 20px;
+            border-radius: 6px;
+            border: 1px solid rgba(0,105,92,0.9);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10px;
+            font-weight: 700;
+            color: #004d40;
+            background: rgba(224,242,241,0.95);
+        }
+
+        .concept-label {
+            font-weight: 600;
+            color: #004d40;
+        }
+
+        .concept-desc {
+            grid-column: 2 / span 1;
+            font-size: 10px;
+            color: #00796b;
+        }
+
+        /* INFO CARDS */
+        .info-row {
+            margin-top: 10mm;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 9mm;
+        }
+
+        .card {
+            border-radius: 9px;
+            border: 1px solid rgba(144,164,174,0.9);
+            background: rgba(252,252,252,0.98);
+            padding: 9px 11px;
+        }
+
+        .card-title {
+            font-weight: 700;
+            font-size: 13px;
+            color: #01579b;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 6px;
+        }
+
+        .members-list p,
+        .simple-text p {
+            font-size: 12px;
+            line-height: 1.6;
+            color: #37474f;
+        }
+
+        .members-list p span {
+            font-weight: 600;
+            color: #0277bd;
+        }
+
+        .group-name {
+            font-size: 13px;
+            font-weight: 700;
+            color: #00796b;
+            margin-top: 4px;
+        }
+
+        .roll-note {
+            font-size: 10px;
+            color: #546e7a;
+            margin-top: 3px;
+        }
+
+        .quote-box {
+            margin-top: 6px;
+            border-radius: 8px;
+            border: 1px dashed rgba(3,155,229,0.9);
+            padding: 6px 9px;
+            background: #e1f5fe;
+            font-size: 11px;
+            color: #01579b;
+        }
+
+        .quote-box strong {
+            color: #0277bd;
+        }
+
+        /* FOOTER */
+        .footer {
+            margin-top: 9mm;
+        }
+
+        .footer-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 7mm;
+        }
+
+        .footer-box {
+            flex: 1;
+            font-size: 12px;
+            line-height: 1.6;
+        }
+
+        .footer-label {
+            font-weight: 700;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #01579b;
+            margin-bottom: 2px;
+        }
+
+        .footer-box p {
+            color: #37474f;
+        }
+
+        .small-muted {
+            font-size: 10px;
+            color: #607d8b;
+            margin-top: 2px;
+        }
+
+        .bottom-bar {
+            margin-top: 5mm;
+            border-top: 1px solid rgba(144,164,174,0.9);
+            padding-top: 4px;
+            text-align: center;
+            font-size: 10px;
+            color: #607d8b;
+        }
+    </style>
+</head>
+<body>
+
+<div class="page">
+    <!-- Decorative -->
+    <div class="left-band"></div>
+    <div class="top-ribbon"></div>
+    <div class="dot-grid"></div>
+
+    <div class="corner-badge">
+        <span>AI &amp; DS</span>
+        <span>FY-BTech D</span>
+    </div>
+
+    <div class="code-fade">
+for (int step = 0; step &lt; n; step++) &#123;
+    analyse(problem[step]);
+    applyLogic();
+&#125;
+
+string result = combine(arrays, strings);
+    </div>
+
+    <div class="content">
+        <!-- HEADER -->
+        <div class="header">
+            <div class="college-name">Zeal College of Engineering and Research</div>
+            <div class="department">Department of Artificial Intelligence &amp; Data Science (AI &amp; DS)</div>
+            <div class="header-line"></div>
+            <div class="header-chips">
+                <div class="chip">Problem Solving and Logic Building</div>
+                <div class="chip">Academic Year: 2025–26</div>
+            </div>
+        </div>
+
+        <!-- MID SECTION -->
+        <div>
+            <div class="mid-row">
+                <!-- Logo -->
+                <div class="logo-block">
+                    <div class="logo-tile">
+                        <span>MH</span>
+                    </div>
+                    <div class="logo-text">
+                        MindHive
+                    </div>
+                </div>
+
+                <!-- Titles -->
+                <div class="center-titles">
+                    <div class="activity-label">Group Activity</div>
+                    <div class="main-title">Problem Solving and Logic Building</div>
+                    <div class="sub-title">Exploring Arrays and Strings through Logic</div>
+
+                    <div class="topic-pill">
+                        Topic: Array and String
+                    </div>
+
+                    <div class="tag-small">// MindHive: many minds, one logical solution</div>
+                </div>
+
+                <!-- Class info -->
+                <div class="class-tag">
+                    <span>Class: FY-BTech D</span>
+                    <span>Branch: AI &amp; DS</span>
+                </div>
+            </div>
+
+            <!-- Concept Strip -->
+            <div class="concept-strip">
+                <div class="concept-title">Core Ideas Highlighted</div>
+                <div class="concept-grid">
+                    <div class="concept-item">
+                        <div class="concept-icon">[]</div>
+                        <div class="concept-label">Arrays</div>
+                        <div class="concept-desc">Organising multiple values in a single structure.</div>
+                    </div>
+                    <div class="concept-item">
+                        <div class="concept-icon">""</div>
+                        <div class="concept-label">Strings</div>
+                        <div class="concept-desc">Working with text and character data.</div>
+                    </div>
+                    <div class="concept-item">
+                        <div class="concept-icon">?</div>
+                        <div class="concept-label">Logic</div>
+                        <div class="concept-desc">Designing step-by-step solutions to problems.</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- INFO ROW -->
+            <div class="info-row">
+                <!-- Submitted By -->
+                <div class="card">
+                    <div class="card-title">Submitted By</div>
+                    <div class="members-list">
+                        <p><span>Ankur Jain</span> — Roll No: AD1419</p>
+                        <p><span>Sahil Pol</span> — Roll No: AD1444</p>
+                        <p><span>Apurva Ghumare</span> — Roll No: AD1412</p>
+                        <p><span>Dhanashri More</span> — Roll No: AD1409</p>
+                        <p><span>Gloria Sonawane</span> — Roll No: AD1458</p>
+                    </div>
+                    <div style="margin-top: 7px;">
+                        <div class="card-title" style="margin-bottom: 2px;">Group Name</div>
+                        <div class="group-name">MindHive</div>
+                        <div class="roll-note">First Year B.Tech • AI &amp; DS • Division D</div>
+                    </div>
+                </div>
+
+                <!-- Submitted To -->
+                <div class="card">
+                    <div class="card-title">Submitted To</div>
+                    <div class="simple-text">
+                        <p>
+                            Puja Pawar Ma'am<br>
+                            Faculty, AI &amp; DS Department<br>
+                            Zeal College of Engineering and Research
+                        </p>
+                    </div>
+                    <div class="quote-box">
+                        <strong>Theme:</strong> Collaborative thinking to convert problems into
+                        structured steps using arrays, strings and logical reasoning.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FOOTER -->
+        <div class="footer">
+            <div class="footer-row">
+                <div class="footer-box">
+                    <div class="footer-label">Class &amp; Division</div>
+                    <p>FY-BTech D</p>
+                    <p class="small-muted">First Year B.Tech — Artificial Intelligence &amp; Data Science</p>
+                </div>
+
+                <div class="footer-box">
+                    <div class="footer-label">Academic Year</div>
+                    <p>2025–26</p>
+                    <p class="small-muted">Group Activity Submission</p>
+                </div>
+
+                <div class="footer-box">
+                    <div class="footer-label">Group Identity</div>
+                    <p>MindHive</p>
+                    <p class="small-muted">“Analyse • Connect • Code • Create”</p>
+                </div>
+            </div>
+
+            <div class="bottom-bar">
+                Zeal College of Engineering and Research • Department of AI &amp; DS • Problem Solving and Logic Building
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

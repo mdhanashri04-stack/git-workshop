@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Jacobian Poster</title>
+
+    <style>
+        /* ---------- PAGE SETUP ---------- */
+        @page {
+            size: A4;
+            margin: 10mm; /* reduced to avoid overflow */
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Segoe UI", "Arial", sans-serif;
+            background: #0b0f14;
+        }
+
+        .poster {
+            width: 210mm;
+            background: #0f172a;
+            margin: auto;
+            padding: 18px 20px; /* reduced */
+            box-sizing: border-box;
+            border: 2px solid #f97316;
+            border-radius: 6px;
+            color: #e5e7eb;
+        }
+
+        /* ---------- COLLEGE HEADER ---------- */
+        .college-header {
+            border-bottom: 2px solid #f97316;
+            padding-bottom: 8px;
+            margin-bottom: 10px;
+        }
+
+        .college-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo-left img,
+        .logo-right img {
+            height: 70px; /* reduced */
+        }
+
+        .college-text {
+            text-align: center;
+            flex: 1;
+            padding: 0 10px;
+        }
+
+        .college-text .society {
+            font-size: 15px;
+            font-style: italic;
+            color: #cbd5f5;
+        }
+
+        .college-text .college-name {
+            font-size: 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+            color: #f97316;
+            margin: 2px 0;
+        }
+
+        .college-text .affiliation {
+            font-size: 13px;
+            font-style: italic;
+            color: #cbd5f5;
+        }
+
+        .college-text .accreditation {
+            font-size: 12px;
+            color: #94a3b8;
+            margin-top: 2px;
+        }
+
+        /* ---------- DEPARTMENT BOX ---------- */
+        .dept-box {
+            margin: 10px 0 12px;
+            padding: 10px;
+            border: 1.5px solid #f97316;
+            background: #020617;
+        }
+
+        .dept-title {
+            text-align: center;
+            font-size: 16px;
+            font-weight: bold;
+            color: #f97316;
+            border-bottom: 1px solid #f97316;
+            padding-bottom: 3px;
+            margin-bottom: 4px;
+        }
+
+        .dept-subtitle {
+            text-align: center;
+            font-size: 13px;
+            color: #cbd5f5;
+            margin-bottom: 6px;
+        }
+
+        .dept-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 4px 8px;
+            font-size: 12.5px;
+            font-weight: 600;
+            color: #e5e7eb;
+        }
+
+        .dept-grid span {
+            color: #f97316;
+            font-weight: bold;
+        }
+
+        /* ---------- POSTER TITLE ---------- */
+        h1 {
+            margin: 0;
+            text-align: center;
+            color: #f97316;
+            font-size: 28px; /* reduced */
+            letter-spacing: 1px;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-size: 13.5px;
+            color: #cbd5f5;
+            margin: 4px 0 10px;
+        }
+
+        /* ---------- CONTENT BLOCKS ---------- */
+        .block {
+            border: 1px solid #334155;
+            border-left: 5px solid #f97316;
+            padding: 10px 12px;
+            margin-bottom: 10px;
+            background: #020617;
+        }
+
+        .block h2 {
+            margin: 0 0 4px 0;
+            font-size: 16px;
+            color: #f97316;
+        }
+
+        .block p,
+        .block ul {
+            font-size: 13px;
+            line-height: 1.45;
+            color: #e5e7eb;
+            margin: 0;
+        }
+
+        ul {
+            padding-left: 16px;
+        }
+
+        /* ---------- FORMULA ---------- */
+        .formula {
+            background: #020617;
+            border: 1px dashed #f97316;
+            padding: 8px;
+            text-align: center;
+            font-size: 14px;
+            margin-top: 6px;
+            color: #fde68a;
+        }
+
+        /* ---------- GRID ---------- */
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .full {
+            grid-column: 1 / -1;
+        }
+
+        /* ---------- PRINT LOCK ---------- */
+        @media print {
+            body {
+                margin: 0;
+            }
+            .poster {
+                page-break-after: avoid;
+            }
+            * {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="poster">
+
+    <!-- COLLEGE HEADER -->
+    <div class="college-header">
+        <div class="college-row">
+            <div class="logo-left">
+                <img src="left_logo.png" alt="College Logo">
+            </div>
+
+            <div class="college-text">
+                <div class="society">Zeal Education Society's</div>
+                <div class="college-name">Zeal College of Engineering & Research, Pune</div>
+                <div class="affiliation">
+                    Autonomous Institute affiliated to Savitribai Phule Pune University
+                </div>
+                <div class="accreditation">
+                    ISO 21001:2018 | NAAC ‘A+’
+                </div>
+            </div>
+
+            <div class="logo-right">
+                <img src="right_logo.png" alt="NAAC Logo">
+            </div>
+        </div>
+    </div>
+
+    <!-- DEPARTMENT BOX -->
+    <div class="dept-box">
+        <div class="dept-title">DEPARTMENT OF ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</div>
+        <div class="dept-subtitle">Engineering Mathematics – I</div>
+
+        <div class="dept-grid">
+            <div><span>CLASS:</span> FY.BTECH</div>
+            <div><span>SEMESTER:</span> I</div>
+            <div><span>ACADEMIC YEAR:</span> 2025–26</div>
+
+            <div><span>DIV:</span> D</div>
+            <div><span>BATCH:</span> D2</div>
+            <div><span>ROLL NO:</span> AD1444</div>
+
+            <div><span>NAME:</span>Sahil Pol</div>
+            <div><span>SUBJECT:</span> ACTIVITY 5</div>
+            <div></div>
+        </div>
+    </div>
+
+    <!-- TITLE -->
+    <h1>Jacobian & Inverse Jacobian</h1>
+    <div class="subtitle">Partial Differentiation • Coordinate Transformation</div>
+
+    <!-- CONTENT -->
+    <div class="block">
+        <h2>Definition</h2>
+        <p>
+            The Jacobian is a determinant formed using first-order partial derivatives.
+            It represents the rate of change of one set of variables with respect to another.
+        </p>
+    </div>
+
+    <div class="block">
+        <h2>Jacobian Matrix</h2>
+        <div class="formula">
+            J = ∂(u, v) / ∂(x, y)<br><br>
+            | ∂u/∂x ∂u/∂y |<br>
+            | ∂v/∂x ∂v/∂y |
+        </div>
+    </div>
+
+    <div class="grid">
+        <div class="block">
+            <h2>Inverse Jacobian</h2>
+            <p>If the transformation is invertible, then:</p>
+            <div class="formula">∂(x, y) / ∂(u, v) = 1 / J</div>
+        </div>
+
+        <div class="block">
+            <h2>Physical Meaning</h2>
+            <ul>
+                <li>Area scaling factor</li>
+                <li>Sensitivity of variables</li>
+                <li>Transformation validity</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="block full">
+        <h2>Engineering Applications</h2>
+        <ul>
+            <li>Robotics and coordinate transformation</li>
+            <li>Fluid mechanics and change of variables</li>
+            <li>Thermodynamics state mapping</li>
+            <li>Computer graphics transformations</li>
+        </ul>
+    </div>
+
+    <div class="block full">
+        <h2>Conclusion</h2>
+        <p>
+            The Jacobian is a fundamental tool for transforming variables between
+            coordinate systems in engineering analysis.
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>

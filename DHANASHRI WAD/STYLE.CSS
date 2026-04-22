@@ -1,0 +1,10 @@
+/* External CSS */
+.external {
+    color: darkgreen;
+    font-size: 18px;
+    font-family: Georgia, serif;
+    line-height: 1.6;
+    border: 2px solid darkgreen;
+    padding: 15px;
+    margin-bottom: 15px;
+}

@@ -1,0 +1,19 @@
+*{
+    font-style: italic;
+}
+ol{
+    background-color: darkorchid;
+}
+dl,ul{
+    color: coral;
+}
+.a
+{
+    color: deeppink;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#xy
+{
+    margin-left: 5%;
+    border: solid 3px rgb(178, 30, 161);
+}

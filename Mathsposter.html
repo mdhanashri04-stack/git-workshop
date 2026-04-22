@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Maxima and Minima Poster</title>
+
+    <style>
+        /* ---------- PAGE SETUP ---------- */
+        @page {
+            size: A4;
+            margin: 15mm;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #eef6fb;
+        }
+
+        .poster {
+            width: 210mm;
+            background: #ffffff;
+            margin: auto;
+            padding: 20px 25px;
+            box-sizing: border-box;
+            border-radius: 10px;
+            border: 2px solid #cfe3f1;
+        }
+
+        /* ---------- HEADER ---------- */
+        .header {
+            margin-bottom: 10px;
+        }
+
+        .header-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo-left img,
+        .logo-right img {
+            height: 70px;
+        }
+
+        .center-text {
+            text-align: center;
+            flex: 1;
+            padding: 0 10px;
+        }
+
+        .center-text .society {
+            font-size: 16px;
+            font-style: italic;
+        }
+
+        .center-text .college-name {
+            font-size: 22px;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 3px 0;
+        }
+
+        .center-text .affiliation {
+            font-size: 14px;
+            font-style: italic;
+        }
+
+        .center-text .accreditation {
+            font-size: 13px;
+            margin-top: 3px;
+        }
+
+        /* ---------- DEPARTMENT / ACADEMIC BOX (THEME MATCHED) ---------- */
+        .dept-box {
+            margin: 10px 0 14px;
+            border: 2px solid #6fa8dc;
+            background: #f0f7fd;
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        .dept-title {
+            text-align: center;
+            font-size: 20px;
+            font-weight: bold;
+            color: #1f4e79;
+            border-bottom: 2px solid #6fa8dc;
+            padding-bottom: 4px;
+            margin-bottom: 6px;
+        }
+
+        .dept-subtitle {
+            text-align: center;
+            font-size: 16px;
+            font-style: italic;
+            color: #1f4e79;
+            margin-bottom: 10px;
+        }
+
+        .dept-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 6px 10px;
+            font-size: 13px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .dept-grid span {
+            color: #1f4e79;
+            font-weight: bold;
+        }
+
+        /* ---------- NAME BOX (FULL WIDTH) ---------- */
+        .name-box {
+            grid-column: 1 / -1;
+            background: #e8f2fb;
+            border: 1.5px solid #6fa8dc;
+            padding: 6px;
+            text-align: center;
+            font-size: 14px;
+            color: #1f4e79;
+            border-radius: 6px;
+        }
+
+        /* ---------- TITLE ---------- */
+        h1 {
+            text-align: center;
+            color: #1f4e79;
+            margin: 8px 0 2px;
+            font-size: 30px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #555;
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        /* ---------- SECTIONS ---------- */
+        .section {
+            margin-bottom: 10px;
+            padding: 10px 12px;
+            border-left: 5px solid #6fa8dc;
+            background: #f7fbff;
+            border-radius: 6px;
+        }
+
+        .section h2 {
+            margin: 0 0 5px;
+            color: #1f4e79;
+            font-size: 17px;
+        }
+
+        .section p,
+        .section ul {
+            font-size: 13px;
+            color: #333;
+            line-height: 1.45;
+        }
+
+        ul {
+            padding-left: 18px;
+            margin: 0;
+        }
+
+        /* ---------- EQUATION ---------- */
+        .equation {
+            background: #e8f2fb;
+            padding: 6px;
+            font-size: 14px;
+            text-align: center;
+            border-radius: 6px;
+            margin: 6px 0;
+            font-weight: 500;
+        }
+
+        /* ---------- GRAPH (TWO IMAGES) ---------- */
+        .graph-box {
+            height: 130px;
+            border: 2px solid #cfe3f1;
+            border-radius: 6px;
+            display: flex;
+            gap: 6px;
+            padding: 6px;
+            background: #ffffff;
+            margin-top: 6px;
+        }
+
+        .graph-box img {
+            width: 50%;
+            height: 100%;
+            object-fit: contain;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="poster">
+
+    <!-- HEADER -->
+    <div class="header">
+        <div class="header-content">
+
+            <div class="logo-left">
+                <img src="left_logo.png" alt="College Logo">
+            </div>
+
+            <div class="center-text">
+                <div class="society">Zeal Education Society's</div>
+                <div class="college-name">Zeal College of Engineering & Research, Pune</div>
+                <div class="affiliation">
+                    An Autonomous Institute affiliated to Savitribai Phule Pune University
+                </div>
+                <div class="accreditation">
+                    ISO:21001:2018 (EoMS) Certified | NAAC ‘A+’
+                </div>
+            </div>
+
+            <div class="logo-right">
+                <img src="right_logo.png" alt="NAAC Logo">
+            </div>
+
+        </div>
+    </div>
+
+    <!-- DEPARTMENT BOX -->
+    <div class="dept-box">
+        <div class="dept-title">DEPARTMENT OF ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</div>
+        <div class="dept-subtitle">Engineering Mathematics</div>
+
+        <div class="dept-grid">
+            <div><span>CLASS:</span> FY.BTECH</div>
+            <div><span>SEMESTER:</span> I</div>
+            <div><span>ACADEMIC YEAR:</span> 2025-26</div>
+
+            <div><span>DIV:</span> D</div>
+            <div><span>BATCH:</span> D1</div>
+            <div><span>ROLL NO:</span> AD1409</div>
+            <div><span>NAME:</span> DHANASHRI RAJENDRA MORE</div>
+
+            <div><span>SUBJECT:</span> ACTIVITY 5</div>
+            <div></div>
+        </div>
+    </div>
+
+    <!-- TITLE -->
+    <h1>Maxima and Minima</h1>
+    <div class="subtitle">Application of Partial Differentiation</div>
+
+    <!-- CONTENT -->
+    <div class="section">
+        <h2>Definition</h2>
+        <p>
+            Maxima and minima refer to the maximum and minimum values of a function.
+            Partial derivatives are used to determine these values for functions of two variables.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>Mathematical Conditions</h2>
+        <p>For a function <b>f(x, y)</b>, stationary points are obtained when:</p>
+        <div class="equation">∂f/∂x = 0 &nbsp;&nbsp; and &nbsp;&nbsp; ∂f/∂y = 0</div>
+        <div class="equation">D = f<sub>xx</sub>f<sub>yy</sub> − (f<sub>xy</sub>)²</div>
+    </div>
+
+    <div class="section">
+        <h2>Applications</h2>
+        <ul>
+            <li>Engineering design optimization</li>
+            <li>Profit maximization and cost minimization</li>
+            <li>Machine learning optimization</li>
+            <li>Architectural surface design</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Graph Illustration</h2>
+        <div class="graph-box">
+            <img src="Maxima&minima 3D graph.png" alt="Maxima Graph">
+            <img src="maxima&minima 2D graph.png" alt="Minima Graph">
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Conclusion</h2>
+        <p>
+            Maxima and minima are essential tools in real-life optimization problems.
+            Partial differentiation helps engineers and scientists achieve optimal solutions.
+        </p>
+    </div>
+</div>
+
+</body>
+</html>

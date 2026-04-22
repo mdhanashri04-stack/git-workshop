@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Class Time Table</title>
+
+  <style>
+  /* ---------- PAGE SETUP ---------- */
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+
+  body {
+    font-family: "Times New Roman", serif;
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+    color: #000;
+  }
+
+  h2 {
+    text-align: center;
+    font-size: 18px;
+    margin: 6px 0;
+    color: #2c3e50;
+  }
+
+  p {
+    text-align: center;
+    font-size: 14px;
+    margin: 4px 0 10px 0;
+  }
+
+  /* ---------- TABLE ---------- */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+  }
+
+  th, td {
+    border: 1px solid #000;
+    padding: 6px;
+    font-size: 12px;
+    text-align: center;
+    vertical-align: middle;
+    word-wrap: break-word;
+  }
+
+  /* ---------- HEADER ---------- */
+  th {
+    background-color: #d6eaf8; /* light blue */
+    font-weight: bold;
+  }
+
+  /* ---------- DAY COLUMN ---------- */
+  .day {
+    background-color: #fdebd0; /* light peach */
+    font-weight: bold;
+    width: 90px;
+  }
+
+  /* ---------- SUBJECT CELLS ---------- */
+  td {
+    background-color: #fdfefe; /* almost white */
+  }
+
+  /* ---------- RECESS COLUMNS ---------- */
+  .recess {
+    background-color: #d5f5e3; /* mint green */
+    font-weight: bold;
+    font-size: 11px;
+    width: 80px;
+  }
+
+  
+</style>
+</head>
+<div class="outer-border">
+    <div class="inner-border">
+<style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Times New Roman", serif;
+        }
+
+        .header {
+            width: 100%;
+            border-bottom: 2px solid black;
+            padding: 10px 20px;
+            box-sizing: border-box;
+        }
+
+        .header-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo-left img,
+        .logo-right img {
+            height: 90px;
+        }
+
+        .center-text {
+            text-align: center;
+            flex: 1;
+            padding: 0 15px;
+        }
+
+        .center-text .society {
+            font-size: 18px;
+            font-style: italic;
+        }
+
+        .center-text .college-name {
+            font-size: 26px;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 5px 0;
+        }
+
+        .center-text .affiliation {
+            font-size: 15px;
+            font-style: italic;
+        }
+
+        .center-text .accreditation {
+            font-size: 14px;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="header">
+    <div class="header-content">
+        <div class="logo-left">
+            <img src="left_logo.png" alt="College Logo">
+        </div>
+        <div class="center-text">
+            <div class="society">Zeal Education Society's</div>
+            <div class="college-name">Zeal College of Engineering & Research, Pune</div>
+            <div class="affiliation">
+                An Autonomous Institute affiliated to Savitribai Phule Pune University
+            </div>
+            <div class="accreditation">
+                ISO:21001:2018 (EoMS) Certified Institute | Accredited with ‘A+’ Grade by NAAC
+            </div>
+        </div>
+        <div class="logo-right">
+            <img src="right_logo.png" alt="NAAC Logo">
+        </div>
+    </div>
+</div>
+<body>
+
+<h2>Class Time Table – Semester I (Div D)</h2>
+<p>
+  <b>Department:</b> AI&DS &nbsp;&nbsp;
+  <b>Academic Year:</b> 2025–2026
+</p>
+
+<table>
+  <tr>
+    <th>Day</th>
+    <th>8:00–9:00</th>
+    <th>9:00–10:00</th>
+    <th class="recess">SHORT<br>RECESS<br>10:00–10:30</th>
+    <th>10:30–11:30</th>
+    <th>11:30–12:30</th>
+    <th class="recess">LONG<br>RECESS<br>12:30–1:15</th>
+    <th>1:15–2:15</th>
+    <th>2:15–3:15</th>
+  </tr>
+
+  <tr>
+    <td class="day">Monday</td>
+    <td colspan="2">
+      CHEM(D1) – PMC [A3-07]<br>
+      PSLB(D2) – AK [A1-04]<br>
+      BEE(D3) – SAP [A3-05]
+    </td>
+    <td></td>
+    <td>IKS – SH<br>A109</td>
+    <td>MATHS – SMZ<br>A109</td>
+    <td></td>
+    <td colspan="2">WAD – PP<br>[A1-02] / A109</td>
+  </tr>
+
+  <tr>
+    <td class="day">Tuesday</td>
+    <td>PSLB – PP<br>A109</td>
+    <td>CHEM – SVD<br>A109</td>
+    <td></td>
+    <td colspan="2">
+      CHEM(D2) – PMC [A3-07]<br>
+      PSLB(D3) – AK [A1-04]<br>
+      BEE(D1) – SAP [A3-05]
+    </td>
+    <td></td>
+    <td>CHEM – SVD<br>[A1-09]</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td class="day">Wednesday</td>
+    <td>BEE – UP<br>[A1-09]</td>
+    <td>MATHS – SMZ<br>A109</td>
+    <td></td>
+    <td colspan="2">PD – SA<br>[A1-09]</td>
+    <td></td>
+    <td colspan="2">
+      CHEM(D3) – PMC [A3-07]<br>
+      PSLB(D1) – AK [A1-04]<br>
+      BEE(D2) – SAP [A3-05]
+    </td>
+  </tr>
+
+  <tr>
+    <td class="day">Thursday</td>
+    <td>BEE – UP<br>[A1-09]</td>
+    <td>MATHS – SMZ<br>A109</td>
+    <td></td>
+    <td colspan="2">PD – SA<br>[A1-09]</td>
+    <td></td>
+    <td>GFM<br>A1-09</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td class="day">Friday</td>
+    <td>MATHS – SMZ<br>A109</td>
+    <td>PSLB – PP<br>A109</td>
+    <td></td>
+    <td>CHEM – SVD<br>A109</td>
+    <td>BEE – UP<br>A109</td>
+    <td></td>
+    <td colspan="2">PD – SA<br>[A1-09]</td>
+  </tr>
+
+  <tr>
+    <td class="day">Saturday</td>
+    <td>PSLB – PP<br>A109</td>
+    <td>IKS – SH<br>A1-09</td>
+    <td></td>
+    <td colspan="2">WAD – PP<br>[A1-02]</td>
+    <td></td>
+    <td colspan="2">Library</td>
+  </tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Attributes and Background Image</title>
+    <style>
+        /* Setting background image */
+        body {
+            background-image: url("Huts.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+            font-family: Arial, sans-serif;
+            color:black;
+            padding: 20px;
+        }
+        /* Image styling */
+        img {
+            border: 2px solid white;
+            border-radius: 8px;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Inserting Images Using Various Attributes</h1>
+    <hr>
+    <!-- Image with width, height and alt -->
+    <h3>1. Image with width, height and alt</h3>
+    <img src="nature.jpg" alt="Nature scenery" width="200" height="150">
+    <!-- Image with title attribute -->
+    <h3>2. Image with title attribute</h3>
+    <img src="mountain.jpg" alt="Mountain view" title="Beautiful Mountain" width="200">
+    <!-- Image aligned to left -->
+    <h3>3. Image aligned to the left</h3>
+    <img src="sunset.jpg" alt="Sunset image" align="left" width="180">
+    <p>
+        This text flows around the left aligned image.  
+    </p>
+    <br clear="all">
+    <!-- Image as a clickable link -->
+    <h3>4. Image as a link</h3>
+    <a href="https://www.example.com">
+        <img src="Tulips.jpeg" alt="Flower image" width="150">
+    </a>
+    <hr>
+</body>
+</html>

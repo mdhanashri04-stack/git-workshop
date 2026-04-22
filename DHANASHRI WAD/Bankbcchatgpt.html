@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bank of Maharashtra BC सेवा केंद्र</title>
+<style>
+body{margin:0;font-family:Arial;background:#f4f6f9}
+header{background:#003366;color:white;padding:15px;text-align:center}
+nav{background:#0059b3;padding:10px;text-align:center}
+nav a{color:white;margin:0 15px;text-decoration:none;font-weight:bold}
+nav a:hover{text-decoration:underline}
+.container{padding:20px}
+.card{background:white;padding:20px;margin:15px 0;border-radius:10px;box-shadow:0 0 10px rgba(0,0,0,0.1)}
+h2{color:#003366}
+input,select,textarea{width:100%;padding:10px;margin:8px 0;border:1px solid #ccc;border-radius:5px}
+button{background:#003366;color:white;padding:10px;border:none;border-radius:5px;cursor:pointer}
+button:hover{background:#0059b3}
+footer{background:#003366;color:white;text-align:center;padding:10px;margin-top:20px}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Bank of Maharashtra BC सेवा केंद्र</h1>
+</header>
+
+<nav>
+<a href="#home">मुख्य पृष्ठ</a>
+<a href="#services">सेवा</a>
+<a href="#contact">संपर्क</a>
+<a href="#account">नवीन खाते</a>
+</nav>
+
+<div class="container">
+
+<div id="home" class="card">
+<h2>स्वागत आहे</h2>
+<p>आपल्या जवळच्या बीसी केंद्राद्वारे बँकिंग सेवा सहज मिळवा.</p>
+</div>
+
+<div id="services" class="card">
+<h2>सेवा</h2>
+<ul>
+<li>रक्कम काढणे</li>
+<li>रक्कम जमा करणे</li>
+<li>पैसे ट्रान्सफर करणे</li>
+<li>नवीन खाते उघडणे</li>
+</ul>
+</div>
+
+<div id="contact" class="card">
+<h2>संपर्क फॉर्म</h2>
+<form onsubmit="return validateContact()">
+<input type="text" id="name" placeholder="नाव">
+<input type="text" id="mobile" placeholder="मोबाईल नंबर">
+<select id="service">
+<option value="">सेवा निवडा</option>
+<option>रक्कम काढणे</option>
+<option>रक्कम जमा करणे</option>
+<option>पैसे ट्रान्सफर करणे</option>
+<option>नवीन खाते</option>
+</select>
+<textarea id="message" placeholder="संदेश"></textarea>
+<button type="submit">सबमिट करा</button>
+</form>
+</div>
+
+<div id="account" class="card">
+<h2>नवीन खाते अर्ज</h2>
+<form onsubmit="return validateAccount()">
+<input type="text" id="fullname" placeholder="पूर्ण नाव">
+<input type="text" id="aadhaar" placeholder="आधार क्रमांक">
+<input type="text" id="phone" placeholder="मोबाईल नंबर">
+<input type="text" id="address" placeholder="पत्ता">
+<input type="date" id="dob">
+<button type="submit">अर्ज सबमिट करा</button>
+</form>
+</div>
+
+<div class="card">
+<h2>बीसी प्रतिनिधी माहिती</h2>
+<p>आपल्या जवळच्या बीसी प्रतिनिधीशी संपर्क साधण्यासाठी संपर्क फॉर्म भरा.</p>
+</div>
+
+</div>
+
+<footer>
+<p>संपर्क: 9765036746 | Bank of Maharashtra BC सेवा केंद्र Kalpana More</p>
+</footer>
+
+<script>
+function validateContact(){
+let name=document.getElementById("name").value;
+let mobile=document.getElementById("mobile").value;
+let service=document.getElementById("service").value;
+
+if(name==""||mobile==""||service==""){
+alert("कृपया सर्व माहिती भरा");
+return false;
+}
+if(mobile.length!=10){
+alert("योग्य मोबाईल नंबर टाका");
+return false;
+}
+alert("फॉर्म यशस्वीपणे सबमिट झाला");
+return true;
+}
+
+function validateAccount(){
+let name=document.getElementById("fullname").value;
+let aadhaar=document.getElementById("aadhaar").value;
+let phone=document.getElementById("phone").value;
+
+if(name==""||aadhaar==""||phone==""){
+alert("कृपया सर्व माहिती भरा");
+return false;
+}
+if(aadhaar.length!=12){
+alert("योग्य आधार क्रमांक टाका");
+return false;
+}
+if(phone.length!=10){
+alert("योग्य मोबाईल नंबर टाका");
+return false;
+}
+alert("अर्ज यशस्वीपणे सबमिट झाला");
+return true;
+}
+</script>
+
+</body>
+</html>

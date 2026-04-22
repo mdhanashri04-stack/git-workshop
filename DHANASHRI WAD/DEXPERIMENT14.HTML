@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Responsive Web Design Demo</title>
+
+    <!-- Important for responsiveness -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        .box {
+            flex: 1;
+            background-color: white;
+            padding: 20px;
+            border-radius: 6px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        /* ---------- Tablet View ---------- */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+
+            header {
+                font-size: 18px;
+            }
+        }
+
+        /* ---------- Mobile View ---------- */
+        @media (max-width: 480px) 
+        {
+    .box {
+        background-color: #ffeaa7;
+        border: 2px solid #e17055;
+         }
+        }
+            header {
+                font-size: 16px;
+                padding: 15px;
+            }
+
+            .box {
+                font-size: 14px;
+            }
+          
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Responsive Web Design</h1>
+</header>
+
+<div class="container">
+    <div class="box">
+        <h3>Desktop View</h3>
+        <p>
+            On large screens, the content is displayed side by side using
+            flexbox. This layout is suitable for desktops and laptops.
+        </p>
+    </div>
+
+    <div class="box">
+        <h3>Tablet View</h3>
+        <p>
+            On tablet-sized screens, the layout changes into a vertical
+            structure to improve readability and usability.
+        </p>
+    </div>
+    <div class="box">
+        <h3>Mobile View</h3>
+        <p>
+            On small mobile screens, font size and spacing are reduced and
+            content is stacked vertically for better viewing.
+        </p>
+        
+    </div>
+</div>
+     <footer>
+    <p>Responsive Web Design using CSS Media Queries</p>
+     </footer>
+</body>
+</html>

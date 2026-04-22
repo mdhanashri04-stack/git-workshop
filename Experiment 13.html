@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Demonstration</title>
+
+    <!-- INTERNAL + EXTERNAL (Simulated) CSS -->
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(135deg, #fdfbfb, #ebedee);
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #4a148c;
+            margin-bottom: 30px;
+        }
+
+        /* INTERNAL CSS */
+        .internal-style {
+            background-color: #e8f5e9;
+            color: #1b5e20;
+            border-left: 6px solid #43a047;
+            padding: 15px;
+            font-size: 18px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+        }
+
+        /* EXTERNAL CSS (Simulated) */
+        .external-style {
+            background-color: #fff3e0;
+            color: #e65100;
+            border-left: 6px solid #fb8c00;
+            padding: 15px;
+            font-size: 18px;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Demonstration of CSS Methods</h1>
+
+    <!-- INLINE CSS -->
+    <p style="
+        background-color: #e3f2fd;
+        color: #0d47a1;
+        border-left: 6px solid #1976d2;
+        padding: 15px;
+        font-size: 18px;
+        border-radius: 6px;
+        margin-bottom: 20px;">
+        This paragraph is styled using <b>Inline CSS</b>.
+    </p>
+
+    <!-- INTERNAL CSS -->
+    <p class="internal-style">
+        This paragraph is styled using <b>Internal CSS</b>.
+    </p>
+
+    <!-- EXTERNAL CSS -->
+    <p class="external-style">
+        This paragraph is styled using <b>External CSS</b>.
+    </p>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+

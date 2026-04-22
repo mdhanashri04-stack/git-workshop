@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Insertion in Web Page</title>
+    <style>
+        /* Setting an image as background */
+        @page {
+            size: A4 portrait;
+        }
+        body {
+            background-image: url("Ocean.jpg"); /* your background image name */
+            background-repeat: no-repeat;
+            background-size: cover;  /* makes the image cover the page */
+            font-family: Arial;
+            margin: 20px;
+        }
+
+        /* Simple styling to make images easier to see */
+        .box {
+            background-color: white;
+            padding: 10px;
+            width: 40%;
+            border: 1px solid #000;
+            overflow:auto;
+        }
+        .clearfix {
+    clear: right; /* Clears the right-floating image */
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 style="color: darkred;font-family: monospace;">Inserting Images in HTML</h1>
+
+    <div class="box">
+        <h2 style="color: cadetblue;font-family: Georgia, 'Times New Roman', Times, serif;">1. Basic Image with alt, width, height</h2>
+        <img src="Tulips.jpeg" 
+             alt="This is a sample image"
+             width="300"
+             height="200">
+
+        <p>
+            <b>Explanation:</b><br>
+            <code>alt</code>- text shown if image doesn't load<br>
+            <code>width</code> + <code>height</code> - control image size
+        </p>
+    </div>
+
+    <br>
+
+    <div class="box">
+        <h2 style="color: coral;font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;">2. Image with Title </h2>
+
+        <img src="Sunset.jpg"
+             alt="Nature image"
+             title="This is a beautiful view"
+             width="300">
+
+        <p>
+            <b>Explanation:</b><br>
+            <code>title</code> - shows a small tooltip when mouse is on the image.
+        </p>
+    </div>
+
+    <br>
+
+    <div class="box">
+        <h2 style="color: indianred;font-family: cursive;">3. Align image (left / right)</h2>
+
+        <!-- align="right" pushes image to the right side -->
+        <img src="Beach.png"
+             alt="Aligned image"
+             width="200"
+             align="right">
+
+        <p>
+            This paragraph comes next to the image because the image
+            is aligned to the right using <code>align="right"</code>.
+        </p>
+        <div class="clearfix"></div> 
+    </div>
+</body>
+</html>

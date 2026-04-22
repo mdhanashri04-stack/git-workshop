@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title Experiment no 10</title>
+</head>
+<body>
+<h2><center>First Year-Time Table</center></h2>
+<table border="10" width="80%" height="300" align="center" cellspacing="0" bgcolor="pink">
+<tr>
+<th bgcolor="pink"Monday</th>
+<td colspan="2"><canter>BXEE</cemter></td>
+<td rowspan="7"<center>S<br>H<br>O<br>R<br>T<br>B<br>R<br>E<br>A<br>K<br></center></td>
+<td><center>BXEE</center></td>
+<td><center>CHEM</center></td>
+<td>rowspan="7"<center>L<br>O<br>N<br>G<br>B<br>R<br>E<br>A<br>K</center></td>
+</tr>
+<tr>
+<th bgcolor="pink">Tuesday</th>
+<td><center>PSLB</center></td>
+<td><center>PD</center></td>
+<td><center>CHEM</center></td>
+<td><center>IKS</center></td>
+<td colspan="2" <center>PSLB </center></td>
+</tr>
+<tr>
+<th bgcolor="pink">Wednesday</th>
+<td><center>PSLB</center></td>
+<td><center>BXEE</center><td>
+<td><center>EMI</center></td>
+<td><center>IKS</center></td>
+<td colspan="2'<center>PSLB</center></td>
+</tr>
+<tr>
+<th bgcolor="pink">Thursday</th>
+<td><center>PD</center></td>
+<td><center>EMI</center></td>
+<td><center>IKS</center></td>
+<td><center>WAD</center></td>
+td colspan="2"<center>PD</center></td>
+</tr>
+<tr>
+<th bgcolor="pink">Firday</th>
+<td><center>CHEM</center></td>
+<td><center>PD</center></td>
+<td><center>BXEE</center></td>
+<td><center>PSLB</center></td>
+<td colspan="2"<center>WAD</center></td>
+</tr>
+<tr>
+<th bgcolor="pink">Satuarday</th>
+<td><center>PD</center></td>
+<td><center>EMI</center></td>
+<td><center>CHEM</center></td>
+</tr>
+</body>
+</html>

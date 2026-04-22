@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Airplane Ticket Booking</title>
+
+    <!-- EXTERNAL CSS LINK -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- INTERNAL CSS -->
+    <style>
+        /* Internal CSS for booking section */
+        .booking-box {
+            background-color: #f0f8ff;
+            border: 2px dashed #0077cc;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        .booking-box h2 {
+            color: #004080;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>SkyWings Airline</h1>
+        <p>Your Journey Begins With Us ✈️</p>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <section class="intro">
+            <h2>Book Your Flight</h2>
+            <p>
+                SkyWings Airline offers safe, comfortable, and affordable air travel
+                across major cities in India and worldwide.
+            </p>
+        </section>
+
+        <!-- BOOKING SECTION -->
+        <section class="booking-box">
+            <h2>Flight Ticket Booking</h2>
+
+            <form>
+                <label>From:</label><br>
+                <input type="text" placeholder="Departure City"><br><br>
+
+                <label>To:</label><br>
+                <input type="text" placeholder="Destination City"><br><br>
+
+                <label>Travel Date:</label><br>
+                <input type="date"><br><br>
+
+                <label>Passengers:</label><br>
+                <input type="number" min="1" max="10"><br><br>
+
+                <!-- INLINE CSS -->
+                <input type="submit" value="Book Ticket"
+                    style="background-color:#0077cc;
+                           color:white;
+                           padding:10px 20px;
+                           border:none;
+                           border-radius:5px;
+                           font-size:16px;">
+            </form>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 SkyWings Airline | Safe • Fast • Reliable</p>
+    </footer>
+
+</body>
+</html>

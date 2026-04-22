@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Countries and Capitals</title>
+
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(135deg, #eef2f7, #ffffff);
+            margin: 0;
+            padding: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            text-shadow: 1px 1px 0 #ccc;
+        }
+
+        /* ---------- MAIN TABLE ---------- */
+        table {
+            border-collapse: collapse;
+            width: 80%;
+            margin: 20px auto;
+            background: #ffffff;
+            border: 3px solid #2c3e50;
+            
+        }
+
+        th, td {
+            border: 2px solid #34495e;
+            padding: 12px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        th {
+            background: linear-gradient(#5dade2, #3498db);
+            color: white;
+            font-size: 15px;
+        }
+
+        td {
+            background-color: #fdfefe;
+        }
+
+        /* ---------- IMAGE ---------- */
+        img {
+            width: 120px;
+            height: auto;
+            border: 2px solid #2c3e50;
+            box-shadow: 3px 3px 6px rgba(0,0,0,0.3);
+            border-radius: 6px;
+        }
+
+        /* ---------- NESTED TABLE ---------- */
+        td table {
+            width: 100%;
+            margin: 10px auto;
+            border: 2px solid #7f8c8d;
+            box-shadow: inset 0 0 6px rgba(0,0,0,0.15);
+        }
+
+        td table th {
+            background: linear-gradient(#a9dfbf, #7dcea0);
+            color: #1e8449;
+            border: 1px solid #1e8449;
+            font-size: 13px;
+        }
+
+        td table td {
+            border: 1px solid #1e8449;
+            background: #f9fefb;
+            font-size: 13px;
+        }
+
+        /* ---------- ROW HOVER (OPTIONAL) ---------- */
+        tr:hover td {
+            background-color: #f2f6f9;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Countries and Their Capitals</h2>
+
+<table>
+    <tr>
+        <th>Country Information</th>
+        <th>Details</th>
+    </tr>
+
+    <tr>
+        <td><b>Country Name</b></td>
+        <td>India</td>
+    </tr>
+
+    <tr>
+        <td><b>National Flag</b></td>
+        <td>
+            <img src="indian flag.jpg" alt="Flag of India">
+        </td>
+    </tr>
+
+    <tr>
+        <td><b>Capital & Major Cities</b></td>
+        <td>
+            <!-- Nested Table -->
+            <table>
+                <tr>
+                    <th>Type</th>
+                    <th>Name</th>
+                </tr>
+                <tr>
+                    <td>Capital</td>
+                    <td>New Delhi</td>
+                </tr>
+                <tr>
+                    <td>Major City</td>
+                    <td>Bengaluru</td>
+                </tr>
+                <tr>
+                    <td>Major City</td>
+                    <td>Mumbai</td>
+                </tr>
+                <tr>
+                    <td>Major City</td>
+                    <td>Pune</td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table>
+
+</body>
+</html>

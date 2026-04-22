@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> Experiment no 6</title>
+</head>
+<body>
+<center><h1>FAVOURITE CAR</h1></center>
+<h1><b>RANGE ROVER</b></h1>
+<img scr="range.jpg" align="right" alt="RANGE ROVER">
+<p><i>Range rover is a luxury suv brand produced byThe Range Rover is a luxury suv known for its
+
+off-road capabilities, elegant design, and advanced technology, with a history dating back to 1970.
+the range rover name was first introduced in 1970 performance and off-road capability</i></p> /br>
+<h1><b>DEFENDER </b></h1>
+<img src="defender.jpg" align="left" alt="DEFENDER">
+<p><i> the land rover defender is one of the most ionic 
+off-road vehicles in automobile history. known for its rugged
+durability exceptional offroad capabilitiesand boxy utilitration design
+the defender has been a favourite of adventures military personnel and off-road anthusiasts since it debut</i></p>
+<br>
+<center>
+<h1><b>DODGE CHALLENGER</b></h1>
+<img src="dodge.jpg" alt="DODGE CHALLENGERS">
+<p><i> the dodge challengers is an ionic American muscle car that has been in production 
+in various forms since its debut in 1970</i></p></center>
+</body>
+</html>
+
+
+

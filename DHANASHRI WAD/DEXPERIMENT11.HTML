@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Basic Information Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+        }
+
+        .form-box {
+            width: 400px;
+            background-color: #ffffff;
+            margin: 50px auto;
+            padding: 20px;
+            border-radius: 6px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.2);
+        }
+        .btn {
+            width: 100%;
+            margin-top: 20px;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            background-color: #2c7be5;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 8px;
+            margin: 6px 0 15px 0;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+
+        .inline {
+            margin-right: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="form-box">
+    <h2>Student Information Form</h2>
+
+    <form>
+
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your name">
+
+        <label>Roll Number:</label>
+        <input type="text" placeholder="Enter roll number">
+
+        <label>Department:</label>
+        <input type="text" placeholder="Enter department">
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" class="inline"> Male
+        <input type="radio" name="gender" class="inline"> Female
+        <input type="radio" name="gender" class="inline"> Other
+        <br><br>
+
+        <label>Interests:</label><br>
+        <input type="checkbox" class="inline"> Coding<br>
+        <input type="checkbox" class="inline"> Dancing<br>
+        <input type="checkbox" class="inline"> Sports<br>
+        <br><br>
+        <input type="submit" value="Submit" class="btn">
+
+    </form>
+</div>
+
+</body>
+</html>

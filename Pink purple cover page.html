@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LogicX - Group Activity Cover Page</title>
+
+    <style>
+        /* ---------- RESET ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* ---------- PAGE & PRINT SETTINGS ---------- */
+        @page {
+            size: A4;
+            margin: 10mm;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #fce4ec;
+            min-height: 100vh;
+        }
+
+        .page {
+            width: 210mm;
+            height: 297mm;
+            margin: 5mm auto;
+            position: relative;
+            padding: 14mm 14mm 16mm 14mm;
+            overflow: hidden;
+            border-radius: 10px;
+            border: 1px solid #e1bee7;
+            background:
+                radial-gradient(circle at top right, rgba(225,190,231,0.7) 0, transparent 55%),
+                radial-gradient(circle at bottom left, rgba(255,204,188,0.7) 0, transparent 55%),
+                #ffffff;
+            box-shadow: 0 10px 26px rgba(0,0,0,0.25);
+            display: flex;
+            flex-direction: column;
+        }
+
+        @media print {
+            body {
+                background: #ffffff;
+            }
+            .page {
+                margin: 0;
+                border-radius: 0;
+                box-shadow: none;
+            }
+        }
+
+        /* ---------- DECORATIVE ELEMENTS ---------- */
+        .right-band {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            right: 0;
+            width: 14mm;
+            background: linear-gradient(180deg, #ff7043, #ab47bc);
+        }
+
+        .angled-header {
+            position: absolute;
+            left: -40mm;
+            right: 40mm;
+            top: 20mm;
+            height: 36mm;
+            background: linear-gradient(120deg, #f8bbd0, #f3e5f5, #d1c4e9);
+            transform: skewY(-5deg);
+            transform-origin: left;
+            opacity: 0.9;
+        }
+
+        .grid-bg {
+            position: absolute;
+            inset: 22mm 18mm 22mm 18mm;
+            background-image:
+                linear-gradient(rgba(186,104,200,0.25) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(186,104,200,0.25) 1px, transparent 1px);
+            background-size: 20px 20px;
+            opacity: 0.32;
+            pointer-events: none;
+        }
+
+        .badge-top-left {
+            position: absolute;
+            left: 18mm;
+            top: 16mm;
+            padding: 7px 14px;
+            border-radius: 999px;
+            border: 1px solid rgba(123,31,162,0.5);
+            background: #f3e5f5;
+            color: #4a148c;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.8px;
+            z-index: 4;
+        }
+
+        .badge-top-left span {
+            display: block;
+        }
+
+        .code-snippet {
+            position: absolute;
+            inset: auto 22mm 24mm 24mm;
+            font-family: "Consolas","Courier New",monospace;
+            font-size: 11px;
+            line-height: 1.5;
+            color: rgba(74,20,140,0.55);
+            white-space: pre;
+            opacity: 0.35;
+            z-index: 1;
+        }
+
+        /* ---------- MAIN CARD ---------- */
+        .card-wrapper {
+            position: relative;
+            z-index: 3;
+            margin-top: 22mm;
+            margin-bottom: 8mm;
+            margin-left: 10mm;
+            margin-right: 10mm;
+            flex: 1;
+            border-radius: 14px;
+            border: 1px solid rgba(179,157,219,0.9);
+            background: rgba(255,255,255,0.96);
+            box-shadow: 0 8px 18px rgba(123,31,162,0.18);
+            padding: 12mm 12mm 10mm 12mm;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* ---------- HEADER INSIDE CARD ---------- */
+        .header {
+            text-align: center;
+            margin-bottom: 8mm;
+        }
+
+        .college-name {
+            font-size: 21px;
+            font-weight: 800;
+            letter-spacing: 0.7px;
+            color: #4a148c;
+        }
+
+        .department {
+            font-size: 13px;
+            margin-top: 4px;
+            color: #5e35b1;
+        }
+
+        .header-line {
+            width: 70%;
+            height: 2px;
+            margin: 8px auto 0;
+            border-radius: 999px;
+            background: linear-gradient(to right, #ab47bc, #ff7043, #7e57c2);
+        }
+
+        .header-chips {
+            margin-top: 6px;
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .chip {
+            padding: 3px 10px;
+            border-radius: 999px;
+            border: 1px solid rgba(123,31,162,0.4);
+            font-size: 11px;
+            color: #4a148c;
+            background: #fce4ec;
+        }
+
+        /* ---------- MIDDLE: LOGO + TITLES ---------- */
+        .middle-layout {
+            display: grid;
+            grid-template-columns: auto 1fr;
+            column-gap: 10mm;
+            align-items: center;
+        }
+
+        .logo-block {
+            text-align: center;
+        }
+
+        .logo-circle-wrap {
+            position: relative;
+            width: 95px;
+            height: 95px;
+            margin: 0 auto 6px;
+        }
+
+        .logo-circle-wrap::before {
+            content: "";
+            position: absolute;
+            inset: 4px;
+            border-radius: 50%;
+            border: 1px dashed rgba(186,104,200,0.7);
+        }
+
+        .logo-circle {
+            position: absolute;
+            inset: 10px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 30% 20%, #ffffff 0, #f48fb1 30%, #6a1b9a 85%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow:
+                0 0 10px rgba(171,71,188,0.7),
+                0 0 16px rgba(239,83,80,0.6);
+        }
+
+        .logo-circle span {
+            font-size: 30px;
+            font-weight: 900;
+            color: #ffffff;
+        }
+
+        .logo-text {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 2.5px;
+            color: #6a1b9a;
+            margin-top: 2px;
+        }
+
+        .titles-block {
+            text-align: left;
+        }
+
+        .activity-label {
+            font-size: 13px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: #6a1b9a;
+        }
+
+        .main-title {
+            font-size: 24px;
+            margin-top: 4px;
+            font-weight: 800;
+            color: #4a148c;
+            text-transform: uppercase;
+        }
+
+        .sub-title {
+            font-size: 14px;
+            margin-top: 4px;
+            color: #5e35b1;
+        }
+
+        .topic-pill {
+            display: inline-block;
+            margin-top: 7px;
+            padding: 6px 16px;
+            border-radius: 999px;
+            border: 1px solid rgba(255,112,67,0.9);
+            background: radial-gradient(circle at top left, #ffe0b2, #ffffff);
+            font-weight: 600;
+            font-size: 13px;
+            color: #e64a19;
+            box-shadow: 0 0 5px rgba(255,112,67,0.6);
+        }
+
+        .tag-small {
+            margin-top: 5px;
+            font-family: "Consolas","Courier New",monospace;
+            font-size: 11px;
+            color: #7e57c2;
+        }
+
+        /* ---------- CONCEPT + CLASS BAR ---------- */
+        .concept-class-row {
+            margin-top: 9mm;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 8mm;
+        }
+
+        .concept-strip {
+            border-radius: 9px;
+            border: 1px solid rgba(186,104,200,0.7);
+            background: linear-gradient(90deg, #f8bbd0, #fff3e0, #ede7f6);
+            padding: 7px 10px;
+        }
+
+        .concept-title {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: #4a148c;
+            margin-bottom: 3px;
+        }
+
+        .concept-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 5px;
+            font-size: 11px;
+        }
+
+        .concept-item {
+            display: grid;
+            grid-template-columns: auto 1fr;
+            column-gap: 4px;
+            row-gap: 1px;
+            align-items: center;
+        }
+
+        .concept-icon {
+            width: 18px;
+            height: 18px;
+            border-radius: 6px;
+            border: 1px solid rgba(81,45,168,0.8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 9px;
+            font-weight: 700;
+            color: #4a148c;
+            background: rgba(237,231,246,0.95);
+        }
+
+        .concept-label {
+            font-weight: 600;
+            color: #4a148c;
+        }
+
+        .concept-desc {
+            grid-column: 2 / span 1;
+            font-size: 10px;
+            color: #6a1b9a;
+        }
+
+        .class-box {
+            border-radius: 9px;
+            border: 1px solid rgba(179,157,219,0.9);
+            background: #f3e5f5;
+            padding: 7px 10px;
+            font-size: 12px;
+            color: #4a148c;
+        }
+
+        .class-label {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            margin-bottom: 2px;
+        }
+
+        .class-box p {
+            margin-top: 1px;
+        }
+
+        /* ---------- INFO SECTION ---------- */
+        .info-row {
+            margin-top: 8mm;
+            display: grid;
+            grid-template-columns: 1.3fr 1fr;
+            gap: 8mm;
+        }
+
+        .info-card {
+            border-radius: 9px;
+            border: 1px solid rgba(179,157,219,0.9);
+            background: rgba(252,251,253,0.98);
+            padding: 8px 10px;
+        }
+
+        .info-title {
+            font-weight: 700;
+            font-size: 13px;
+            color: #4a148c;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 5px;
+        }
+
+        .members-list p,
+        .simple-text p {
+            font-size: 12px;
+            line-height: 1.6;
+            color: #4e342e;
+        }
+
+        .members-list p span {
+            font-weight: 600;
+            color: #6a1b9a;
+        }
+
+        .group-name {
+            font-size: 13px;
+            font-weight: 700;
+            color: #d84315;
+            margin-top: 4px;
+        }
+
+        .roll-note {
+            font-size: 10px;
+            color: #795548;
+            margin-top: 3px;
+        }
+
+        .quote-box {
+            margin-top: 6px;
+            border-radius: 8px;
+            border: 1px dashed rgba(171,71,188,0.9);
+            padding: 6px 8px;
+            background: #fce4ec;
+            font-size: 11px;
+            color: #6a1b9a;
+        }
+
+        .quote-box strong {
+            color: #ad1457;
+        }
+
+        /* ---------- FOOTER INSIDE CARD ---------- */
+        .footer-inner {
+            margin-top: 7mm;
+            display: flex;
+            justify-content: space-between;
+            gap: 8mm;
+            font-size: 11px;
+        }
+
+        .footer-block {
+            flex: 1;
+        }
+
+        .footer-label {
+            font-weight: 700;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.4px;
+            color: #4a148c;
+            margin-bottom: 2px;
+        }
+
+        .footer-block p {
+            color: #4e342e;
+            font-size: 12px;
+        }
+
+        .footer-small {
+            font-size: 10px;
+            color: #6d4c41;
+            margin-top: 1px;
+        }
+
+        /* ---------- BOTTOM BAR OUTSIDE CARD ---------- */
+        .bottom-bar {
+            margin-top: auto;
+            padding-top: 4px;
+            text-align: center;
+            font-size: 10px;
+            color: #6d4c41;
+        }
+    </style>
+</head>
+<body>
+
+<div class="page">
+    <!-- Decorative -->
+    <div class="right-band"></div>
+    <div class="angled-header"></div>
+    <div class="grid-bg"></div>
+
+    <div class="badge-top-left">
+        <span>AI &amp; DS</span>
+        <span>FY-BTech D</span>
+    </div>
+
+    <div class="code-snippet">
+int index = 0;
+while (index &lt; arrayLength) &#123;
+    updateLogic(array[index]);
+    index++;
+&#125;
+
+if (isValid(stringInput)) &#123;
+    solveProblem();
+&#125; else &#123;
+    refineApproach();
+&#125;
+    </div>
+
+    <!-- MAIN CARD -->
+    <div class="card-wrapper">
+        <!-- HEADER -->
+        <div class="header">
+            <div class="college-name">Zeal College of Engineering and Research</div>
+            <div class="department">Department of Artificial Intelligence &amp; Data Science (AI &amp; DS)</div>
+            <div class="header-line"></div>
+            <div class="header-chips">
+                <div class="chip">Problem Solving and Logic Building</div>
+                <div class="chip">Academic Year: 2025–26</div>
+            </div>
+        </div>
+
+        <!-- MIDDLE: LOGO + TITLES -->
+        <div class="middle-layout">
+            <!-- Logo -->
+            <div class="logo-block">
+                <div class="logo-circle-wrap">
+                    <div class="logo-circle">
+                        <span>LX</span>
+                    </div>
+                </div>
+                <div class="logo-text">LogicX</div>
+            </div>
+
+            <!-- Titles -->
+            <div class="titles-block">
+                <div class="activity-label">Group Activity</div>
+                <div class="main-title">Problem Solving and Logic Building</div>
+                <div class="sub-title">A Study of Arrays and Strings in Logical Problem Solving</div>
+
+                <div class="topic-pill">
+                    Topic: Array and String
+                </div>
+
+                <div class="tag-small">// LogicX: from clear logic to clean code</div>
+            </div>
+        </div>
+
+        <!-- CONCEPTS + CLASS -->
+        <div class="concept-class-row">
+            <div class="concept-strip">
+                <div class="concept-title">Core Concepts Highlighted</div>
+                <div class="concept-grid">
+                    <div class="concept-item">
+                        <div class="concept-icon">[]</div>
+                        <div class="concept-label">Arrays</div>
+                        <div class="concept-desc">Storing and accessing data in indexed form.</div>
+                    </div>
+                    <div class="concept-item">
+                        <div class="concept-icon">""</div>
+                        <div class="concept-label">Strings</div>
+                        <div class="concept-desc">Manipulating character sequences logically.</div>
+                    </div>
+                    <div class="concept-item">
+                        <div class="concept-icon">&amp;&amp;</div>
+                        <div class="concept-label">Logic</div>
+                        <div class="concept-desc">Condition checks, loops and decisions.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="class-box">
+                <div class="class-label">Class &amp; Division</div>
+                <p>FY-BTech D</p>
+                <p class="footer-small">First Year B.Tech &mdash; AI &amp; DS</p>
+            </div>
+        </div>
+
+        <!-- INFO ROW -->
+        <div class="info-row">
+            <!-- Submitted By -->
+            <div class="info-card">
+                <div class="info-title">Submitted By</div>
+                <div class="members-list">
+                    <p><span>Dhanashri More</span> — Roll No: AD1409</p>
+                    <p><span>Janvhi Ugle</span> — Roll No: AD1420</p>
+                    <p><span>Neha Kale</span> — Roll No: AD1422</p>
+                    <p><span>Shriteja Kulkarni</span> — Roll No: AD1426</p>
+                </div>
+                <div style="margin-top: 6px;">
+                    <div class="info-title" style="margin-bottom: 2px;">Group Name</div>
+                    <div class="group-name">LogicX</div>
+                    <div class="roll-note">First Year B.Tech • AI &amp; DS • Division D</div>
+                </div>
+            </div>
+
+            <!-- Submitted To -->
+            <div class="info-card">
+                <div class="info-title">Submitted To</div>
+                <div class="simple-text">
+                    <p>
+                        Puja Pawar Ma'am<br>
+                        Faculty, AI &amp; DS Department<br>
+                        Zeal College of Engineering and Research
+                    </p>
+                </div>
+                <div class="quote-box">
+                    <strong>Theme:</strong> Applying arrays and strings to design
+                    structured, step-by-step solutions for logical problems.
+                </div>
+            </div>
+        </div>
+
+        <!-- FOOTER INSIDE CARD -->
+        <div class="footer-inner">
+            <div class="footer-block">
+                <div class="footer-label">Subject</div>
+                <p>Problem Solving and Logic Building</p>
+            </div>
+            <div class="footer-block">
+                <div class="footer-label">Academic Year</div>
+                <p>2025–26</p>
+            </div>
+            <div class="footer-block">
+                <div class="footer-label">Group Identity</div>
+                <p>LogicX</p>
+                <p class="footer-small">“Think • Trace • Test • Solve”</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom bar outside card -->
+    <div class="bottom-bar">
+        Zeal College of Engineering and Research • Department of AI &amp; DS • Group Activity on Arrays and Strings
+    </div>
+</div>
+
+</body>
+</html>

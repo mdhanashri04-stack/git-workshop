@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Web Design Demo</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #34495e;
+        }
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+        }
+        nav a:hover {
+            background-color: #1abc9c;
+        }
+        .container {
+            display: flex;
+            padding: 20px;
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 15px;
+            flex: 1;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .card img {
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+            nav {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+        @media (max-width: 480px) {
+            header {
+                font-size: 18px;
+            }
+            nav a {
+                padding: 10px;
+                width: 100%;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Responsive Web Design</h1>
+        <p>CSS Media Queries Demonstration</p>
+    </header>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+    <div class="container">
+        <div class="card">
+            <img src="https://cdn.mos.cms.futurecdn.net/zTtoB8ok6MMSrQtnqeZdnA.jpg" alt="Responsive Image">
+            <h3>Desktop View</h3>
+            <p>On large screens, cards are displayed side by side.</p>
+        </div>
+        <div class="card">
+            <img src="https://p3-ofp.static.pub/fes/cms/2023/02/22/5rhddw9d8vm9xfkexcwzvvi9lindg8985574.png" alt="Responsive Image">
+            <h3>Tablet View</h3>
+            <p>On tablets, layout adjusts automatically.</p>
+        </div>
+        <div class="card">
+            <img src="https://img-prd-pim.poorvika.com/product/vivo-t3-pro-5g-emerald-green-256gb-8gb-ram-front-back-view.png" alt="Responsive Image">
+            <h3>Mobile View</h3>
+            <p>On mobile devices, cards stack vertically.</p>
+        </div>
+    </div>
+    <footer>
+        <p>© 2025 Responsive Web Design Demo</p>
+    </footer>
+</body>
+</html>
